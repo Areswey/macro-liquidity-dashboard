@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>宏观资金流向面板</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">Macro Funding Board</div>
+        <div class="title">宏观资金流向面板</div>
+      </div>
+      <div class="status" id="statusText">正在加载</div>
+    </header>
+
+    <nav class="nav" id="navTabs"></nav>
+
+    <main class="page">
+      <section class="hero">
+        <div>
+          <h1 id="pageTitle">资金总览</h1>
+          <p id="pageDesc">只看市场有没有钱，钱是进来还是出去。</p>
+        </div>
+      </section>
+
+      <section class="cards" id="summaryCards"></section>
+      <section class="content-grid" id="pageBody"></section>
+    </main>
+
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>
