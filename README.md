@@ -39,7 +39,7 @@
 
 ## 启动方式
 
-- macOS：双击 [启动.command](启动.command)
+- macOS：首次下载后，在项目目录执行 `chmod +x 启动.command`，再双击 [启动.command](启动.command)
 
 启动后打开：
 
